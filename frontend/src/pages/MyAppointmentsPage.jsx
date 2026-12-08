@@ -79,7 +79,7 @@ export default function MyAppointmentsPage() {
       </div>
 
       {visible.length === 0 ? (
-        <p>No appointments match.</p>
+        <p className="empty">No appointments match your filters.</p>
       ) : (
         <div className="grid">
           {visible.map((a) => (
