@@ -295,3 +295,90 @@ body { background: var(--tb-ground); color: var(--tb-text); font-family: var(--t
   .tb-nav-link { font-size: 13px; padding: 8px 10px; white-space: nowrap; }
   .tb-btn-ghost-dark { margin-left: auto; }
 }
+
+/* ===== Token Board motion: feedback, continuity, and one focal moment (token issued) ===== */
+:root { --tb-ease: cubic-bezier(.16, 1, .3, 1); }
+
+/* Continuity: each page settles in instead of popping */
+.tb-page, .tb-login { animation: tb-page-in .28s var(--tb-ease); }
+@keyframes tb-page-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+/* Feedback: buttons press */
+.tb-btn { transition: background-color .15s ease-out, border-color .15s ease-out, color .15s ease-out, transform .1s ease-out; }
+.tb-btn:active:not(:disabled) { transform: translateY(1px) scale(.985); }
+
+/* Doctor pick: the avatar takes an amber ring */
+.tb-avatar { transition: box-shadow .2s var(--tb-ease); }
+.tb-doctor:has(input:checked) .tb-avatar { box-shadow: 0 0 0 3px var(--tb-blue-tint), 0 0 0 5px var(--tb-amber); }
+
+/* Slot tiles: ink fills the chosen tile from the bottom, like a board lighting up */
+.tb-slot { overflow: hidden; isolation: isolate; }
+.tb-slot::before { content: ""; position: absolute; inset: 0; background: var(--tb-ink); transform: scaleY(0); transform-origin: bottom; transition: transform .26s var(--tb-ease); z-index: -1; }
+.tb-slot:has(input:checked) { background: var(--tb-surface); }
+.tb-slot:has(input:checked)::before { transform: scaleY(1); }
+.tb-slot-time, .tb-slot-state { transition: color .2s ease-out; }
+
+/* Visit type: one thumb slides between In-person and Video */
+.tb-segment { position: relative; }
+.tb-segment::before { content: ""; position: absolute; top: 4px; bottom: 4px; left: 4px; width: calc(50% - 6px); background: var(--tb-surface); border-radius: 5px; box-shadow: 0 1px 2px rgba(15,36,54,.12), 0 1px 4px rgba(15,36,54,.06); transition: transform .3s var(--tb-ease); }
+.tb-segment:has(input[value="video"]:checked)::before { transform: translateX(calc(100% + 4px)); }
+.tb-segment label { z-index: 1; }
+.tb-segment label:has(input:checked) span { background: transparent; box-shadow: none; color: var(--tb-text); }
+
+/* Login board: the eight slots switch on once, left to right */
+.tb-board-slots li { animation: tb-slot-on .5s var(--tb-ease) both; }
+.tb-board-slots li:nth-child(2) { animation-delay: 40ms; } .tb-board-slots li:nth-child(3) { animation-delay: 80ms; }
+.tb-board-slots li:nth-child(4) { animation-delay: 120ms; } .tb-board-slots li:nth-child(5) { animation-delay: 160ms; }
+.tb-board-slots li:nth-child(6) { animation-delay: 200ms; } .tb-board-slots li:nth-child(7) { animation-delay: 240ms; }
+.tb-board-slots li:nth-child(8) { animation-delay: 280ms; }
+@keyframes tb-slot-on { from { color: #3A5672; background: #132B42; } to { color: var(--tb-amber); background: var(--tb-ink-2); } }
+
+/* Appointment rows arrive as a list (stagger capped at six) */
+.tb-appt { animation: tb-row-in .34s var(--tb-ease) both; transition: border-color .15s, box-shadow .15s, background-color .3s ease-out; }
+.tb-appt:nth-child(2) { animation-delay: 35ms; } .tb-appt:nth-child(3) { animation-delay: 70ms; }
+.tb-appt:nth-child(4) { animation-delay: 105ms; } .tb-appt:nth-child(5) { animation-delay: 140ms; }
+.tb-appt:nth-child(n+6) { animation-delay: 175ms; }
+@keyframes tb-row-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+/* Cancel: the token greys and a strike draws across the time */
+.tb-token { transition: background-color .3s ease-out; }
+.tb-token-time { position: relative; }
+.tb-appt.is-cancelled .tb-token-time { text-decoration: none; }
+.tb-token-time::after { content: ""; position: absolute; left: -4px; right: -4px; top: 52%; height: 2px; background: currentColor; transform: scaleX(0); transform-origin: left; transition: transform .36s var(--tb-ease) .08s; }
+.tb-appt.is-cancelled .tb-token-time::after { transform: scaleX(1); }
+.tb-pill { transition: background-color .3s ease-out; }
+
+/* Focal moment: the token is issued */
+.tb-summary.is-issued .tb-summary-time { animation: tb-issue-glow .9s var(--tb-ease); }
+@keyframes tb-issue-glow { 0% { text-shadow: 0 0 0 rgba(244,178,62,0); transform: scale(1); } 30% { text-shadow: 0 0 28px rgba(244,178,62,.55); transform: scale(1.04); } 100% { text-shadow: 0 0 0 rgba(244,178,62,0); transform: scale(1); } }
+.tb-summary-time { transform-origin: left center; }
+.tb-issued { margin-top: 16px; padding: 14px; border-radius: var(--tb-radius-sm); background: var(--tb-ink-2); border: 1px solid var(--tb-ink-line); display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #fff; animation: tb-issue-reveal .55s var(--tb-ease) .12s both; }
+.tb-issued a { color: var(--tb-amber); font-weight: 600; }
+.tb-issued-stamp { align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--tb-ink); background: var(--tb-amber); padding: 3px 8px; border-radius: 4px; animation: tb-stamp .4s var(--tb-ease) .35s both; }
+@keyframes tb-issue-reveal { from { clip-path: inset(0 100% 0 0 round 7px); } to { clip-path: inset(0 0 0 0 round 7px); } }
+@keyframes tb-stamp { from { opacity: 0; transform: scale(1.25) rotate(-4deg); } to { opacity: 1; transform: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .tb-page, .tb-login, .tb-appt, .tb-board-slots li { animation: none; }
+  .tb-btn:active:not(:disabled) { transform: none; }
+  .tb-slot::before, .tb-segment::before, .tb-token-time::after { transition: none; }
+  .tb-summary.is-issued .tb-summary-time, .tb-issued, .tb-issued-stamp { animation: tb-fade .2s ease-out both; }
+  @keyframes tb-fade { from { opacity: 0; } to { opacity: 1; } }
+}
+
+/* Review fixes: amber stays on numerals only; mobile nav, icon, sticky token */
+.tb-doctor:has(input:checked) .tb-avatar { box-shadow: 0 0 0 3px var(--tb-blue-tint), 0 0 0 5px var(--tb-blue); }
+.tb-issued-stamp { background: #fff; color: var(--tb-ink); }
+.tb-issued a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+.tb-placeholder svg { flex: none; }
+@media (max-width: 900px) {
+  .tb-summary { position: sticky; bottom: 0; top: auto; z-index: 10; padding: 16px 20px; }
+  .tb-summary-facts { display: none; }
+  .tb-summary-time { font-size: 44px; margin-bottom: 8px; }
+  .tb-fee { padding: 10px 0; margin-bottom: 12px; }
+}
+@media (max-width: 640px) {
+  .tb-topbar-inner { position: relative; }
+  .tb-nav .tb-btn-ghost-dark { position: absolute; top: 10px; right: 16px; margin: 0; }
+}
+@media (max-width: 640px) { .tb-nav { gap: 0; } .tb-nav-link { font-size: 12.5px; padding: 7px 8px; } }

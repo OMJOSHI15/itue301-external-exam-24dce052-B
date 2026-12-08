@@ -42,6 +42,7 @@ export default function BookAppointmentPage() {
     setSubmitting(true);
     try {
       const res = await api('/appointments', { token, method: 'POST', body: { doctorId, date, timeSlot, visitType } });
+      setTaken((t) => [...t, `${doctorId}|${date}|${timeSlot}`]); // the slot is now held, so block a duplicate press
       setResult({ type: 'success', text: res.data.appointmentNo });
     } catch (err) {
       if (err.status === 401) {
@@ -118,8 +119,7 @@ export default function BookAppointmentPage() {
           </fieldset>
         </div>
 
-        <aside className="tb-summary" aria-live="polite">
-          <p className="tb-summary-label">Your token</p>
+        <aside className={`tb-summary${result?.type === 'success' ? ' is-issued' : ''}`} aria-live="polite" aria-label="Your token">
           <p className="tb-summary-time" key={timeSlot}>{timeSlot}</p>
           <dl className="tb-summary-facts">
             <div><dt>Doctor</dt><dd>{selectedDoctor ? selectedDoctor.name : 'Not selected'}</dd></div>
@@ -127,14 +127,15 @@ export default function BookAppointmentPage() {
             <div><dt>Visit</dt><dd>{visitType === 'video' ? 'Video consultation' : 'In-person at clinic'}</dd></div>
           </dl>
           <p className="tb-fee">Payable fee: ₹{payableFee}</p>
-          <button type="submit" className="tb-btn tb-btn-amber tb-btn-block" disabled={submitting || loadingDoctors}>
+          <button type="submit" className="tb-btn tb-btn-primary tb-btn-block" disabled={submitting || loadingDoctors || isTaken(timeSlot)}>
             {submitting ? 'Booking…' : 'Book appointment'}
           </button>
 
           {result?.type === 'success' && (
-            <div className="tb-alert tb-alert-success" role="status">
-              <CheckIcon size={16} />
-              <span>Booked. Your appointment number is <b className="tb-mono">{result.text}</b>. <Link to="/my-appointments">View my appointments</Link></span>
+            <div className="tb-issued" role="status" key={result.text}>
+              <span className="tb-issued-stamp"><CheckIcon size={14} /> Token issued</span>
+              <span>Booked. Your appointment number is <b className="tb-mono">{result.text}</b>.</span>
+              <Link to="/my-appointments">View my appointments</Link>
             </div>
           )}
           {result?.type === 'error' && (

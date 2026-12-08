@@ -17,8 +17,7 @@ export default function DoctorPanel() {
         <div>
           <h2 className="tb-h2">Status updates</h2>
           <p className="tb-muted">
-            Moving patients through booked → checked-in → in-consultation → completed will live here.
-            The API is ready: <code>PATCH /api/v1/appointments/:id/status</code>.
+            Status updates for your patients will appear here: booked → checked-in → in-consultation → completed.
           </p>
         </div>
       </section>

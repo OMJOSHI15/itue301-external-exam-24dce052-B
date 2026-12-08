@@ -36,7 +36,7 @@ export default function AppointmentCard({
       </div>
 
       <dl className="tb-appt-facts">
-        <div><dt>Visit</dt><dd className="tb-visit">{visitType === 'video' ? 'Video' : 'In-person'}
+        <div><dt>Visit</dt><dd className="tb-visit">{visitType !== 'video' && 'In-person'}
           {visitType === 'video' && <span className="tb-tag"><VideoIcon size={12} />VIDEO</span>}</dd></div>
         <div><dt>Fee</dt><dd className="tb-num">₹{fee}</dd></div>
       </dl>
