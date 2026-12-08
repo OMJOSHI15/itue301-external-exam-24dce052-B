@@ -92,18 +92,18 @@ Network tab under Slow 3G: `DoctorPanel-*.js` downloads only when `/doctor` is o
 
 | Request | X-Cache | Response time (ms) |
 |---|---|---|
-| 1 | MISS | ___ |
-| 2 | MISS | ___ |
-| 3 | MISS | ___ |
-| 1 | HIT | ___ |
-| 2 | HIT | ___ |
-| 3 | HIT | ___ |
-| **Average MISS** | | ___ |
-| **Average HIT** | | ___ |
+| 1 | MISS | 8 |
+| 2 | MISS | 4 |
+| 3 | MISS | 8 |
+| 1 | HIT | 5 |
+| 2 | HIT | 5 |
+| 3 | HIT | 5 |
+| **Average MISS** | | 6.67 |
+| **Average HIT** | | 5.00 |
 
 To get a MISS, call `PATCH /doctors/:id` as the doctor, or wait 60 s.
 
-Interpretation: a HIT is served straight from process memory with no MongoDB round-trip, so it is about ___× faster than a MISS, which queries the database.
+Interpretation: a HIT skips the MongoDB query and is served from process memory, so it averaged 5.00 ms against 6.67 ms for a MISS (about 25% faster, 1.33×); the gap is small here because MongoDB runs locally with only 3 doctors, and it grows with a remote database or a larger collection.
 
 ## 8. Event-driven reminder (Task 5c)
 
