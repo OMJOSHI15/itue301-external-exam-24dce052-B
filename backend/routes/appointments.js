@@ -29,7 +29,7 @@ router.post('/', authGuard, authorize('patient'), validateAppointment, async (re
   if (clash) {
     return res.status(409).json({
       success: false,
-      message: `Dr. ${doctor.name} is already booked at ${timeSlot} on ${date.toISOString().slice(0, 10)}`,
+      message: `${doctor.name} is already booked at ${timeSlot} on ${date.toISOString().slice(0, 10)}`,
     });
   }
 
