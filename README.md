@@ -83,10 +83,12 @@ To get the "before" number, temporarily change the `lazy(...)` line in `frontend
 
 | Build | Main JS bundle (`index-*.js`) | Separate DoctorPanel chunk |
 |---|---|---|
-| Before lazy loading | ___ kB (gzip ___ kB) | none |
-| After lazy loading | ___ kB (gzip ___ kB) | `DoctorPanel-*.js` ___ kB |
+| Before lazy loading | 182.03 kB (gzip 58.60 kB) | none (DoctorPanel inside the main bundle) |
+| After lazy loading | 182.50 kB (gzip 59.02 kB) | `DoctorPanel-MEd_OXyM.js` 0.70 kB (gzip 0.37 kB) |
 
 Network tab under Slow 3G: `DoctorPanel-*.js` downloads only when `/doctor` is opened.
+
+Analysis: lazy loading moved DoctorPanel into its own 0.70 kB chunk that patients never download. The main bundle grew slightly (+0.47 kB) because React.lazy, Suspense and Vite's dynamic-import loader are added to it, and DoctorPanel is still a small placeholder. The saving grows as the doctor tools grow, because every byte added to DoctorPanel stays out of the bundle patients load.
 
 ## 7. Cache timings: GET /api/v1/doctors (Task 5b)
 

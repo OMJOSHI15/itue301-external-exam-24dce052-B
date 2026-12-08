@@ -1,0 +1,470 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-08T08:32:06+00:00",
+  "title": "Design System: MediSlot",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "neutral",
+        "displayName": "Waiting-Room Ink",
+        "canonical": "oklch(25.3% 0.044 246)",
+        "tonalRamp": [
+          "oklch(15% 0.022 246)",
+          "oklch(26% 0.028 246)",
+          "oklch(38% 0.034 246)",
+          "oklch(49% 0.041 246)",
+          "oklch(61% 0.041 246)",
+          "oklch(72% 0.034 246)",
+          "oklch(84% 0.028 246)",
+          "oklch(95% 0.022 246)"
+        ]
+      },
+      "ground": {
+        "role": "neutral",
+        "displayName": "Board Ground",
+        "canonical": "oklch(95.9% 0.008 242)",
+        "tonalRamp": [
+          "oklch(15% 0.004 242)",
+          "oklch(26% 0.005 242)",
+          "oklch(38% 0.006 242)",
+          "oklch(49% 0.007 242)",
+          "oklch(61% 0.007 242)",
+          "oklch(72% 0.006 242)",
+          "oklch(84% 0.005 242)",
+          "oklch(95% 0.004 242)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted Slate",
+        "canonical": "oklch(50.0% 0.035 252)",
+        "tonalRamp": [
+          "oklch(15% 0.017 252)",
+          "oklch(26% 0.022 252)",
+          "oklch(38% 0.027 252)",
+          "oklch(49% 0.032 252)",
+          "oklch(61% 0.032 252)",
+          "oklch(72% 0.027 252)",
+          "oklch(84% 0.022 252)",
+          "oklch(95% 0.017 252)"
+        ]
+      },
+      "clinical-blue": {
+        "role": "primary",
+        "displayName": "Clinical Blue",
+        "canonical": "oklch(46.9% 0.143 256)",
+        "tonalRamp": [
+          "oklch(15% 0.070 256)",
+          "oklch(26% 0.091 256)",
+          "oklch(38% 0.112 256)",
+          "oklch(49% 0.133 256)",
+          "oklch(61% 0.133 256)",
+          "oklch(72% 0.112 256)",
+          "oklch(84% 0.091 256)",
+          "oklch(95% 0.070 256)"
+        ]
+      },
+      "token-amber": {
+        "role": "secondary",
+        "displayName": "Token Amber",
+        "canonical": "oklch(80.6% 0.147 77)",
+        "tonalRamp": [
+          "oklch(15% 0.072 77)",
+          "oklch(26% 0.094 77)",
+          "oklch(38% 0.115 77)",
+          "oklch(49% 0.136 77)",
+          "oklch(61% 0.136 77)",
+          "oklch(72% 0.115 77)",
+          "oklch(84% 0.094 77)",
+          "oklch(95% 0.072 77)"
+        ]
+      },
+      "alert-red": {
+        "role": "tertiary",
+        "displayName": "Alert Red",
+        "canonical": "oklch(50.0% 0.182 30)",
+        "tonalRamp": [
+          "oklch(15% 0.089 30)",
+          "oklch(26% 0.116 30)",
+          "oklch(38% 0.142 30)",
+          "oklch(49% 0.169 30)",
+          "oklch(61% 0.169 30)",
+          "oklch(72% 0.142 30)",
+          "oklch(84% 0.116 30)",
+          "oklch(95% 0.089 30)"
+        ]
+      },
+      "confirm-green": {
+        "role": "tertiary",
+        "displayName": "Confirm Green",
+        "canonical": "oklch(50.9% 0.130 151)",
+        "tonalRamp": [
+          "oklch(15% 0.064 151)",
+          "oklch(26% 0.083 151)",
+          "oklch(38% 0.102 151)",
+          "oklch(49% 0.121 151)",
+          "oklch(61% 0.121 151)",
+          "oklch(72% 0.102 151)",
+          "oklch(84% 0.083 151)",
+          "oklch(95% 0.064 151)"
+        ]
+      },
+      "ink-raised": {
+        "role": "neutral",
+        "displayName": "Raised Ink"
+      },
+      "ink-line": {
+        "role": "neutral",
+        "displayName": "Ink Rule"
+      },
+      "ink-text": {
+        "role": "neutral",
+        "displayName": "Ink Text"
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Sheet White"
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline"
+      },
+      "line-strong": {
+        "role": "neutral",
+        "displayName": "Strong Hairline"
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Chart Text"
+      },
+      "clinical-blue-hover": {
+        "role": "primary",
+        "displayName": "Clinical Blue Deep"
+      },
+      "blue-tint": {
+        "role": "primary",
+        "displayName": "Blue Tint"
+      },
+      "red-tint": {
+        "role": "tertiary",
+        "displayName": "Red Tint"
+      },
+      "green-tint": {
+        "role": "tertiary",
+        "displayName": "Green Tint"
+      },
+      "status-booked": {
+        "role": "tertiary",
+        "displayName": "Status Booked"
+      },
+      "status-checked-in": {
+        "role": "tertiary",
+        "displayName": "Status Checked-in"
+      },
+      "status-in-consultation": {
+        "role": "tertiary",
+        "displayName": "Status In Consultation"
+      },
+      "status-completed": {
+        "role": "tertiary",
+        "displayName": "Status Completed"
+      },
+      "status-cancelled": {
+        "role": "tertiary",
+        "displayName": "Status Cancelled"
+      }
+    },
+    "typographyMeta": {
+      "token-display": {
+        "displayName": "Token Display",
+        "purpose": "The selected slot in the sticky token summary; one per screen."
+      },
+      "display": {
+        "displayName": "Display",
+        "purpose": "Login board headline only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Page title, one per page."
+      },
+      "token-numeral": {
+        "displayName": "Token Numeral",
+        "purpose": "Time on each appointment row's ink chip."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Section, empty-state and auth card headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text and field values."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Field labels, meta lines, counts."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "Appointment numbers and inline code only."
+      }
+    },
+    "shadows": [
+      {
+        "name": "sheet",
+        "value": "0 1px 2px rgba(15,36,54,.06), 0 2px 8px rgba(15,36,54,.04)",
+        "purpose": "Resting white surfaces and appointment rows."
+      },
+      {
+        "name": "row-lift",
+        "value": "0 2px 4px rgba(15,36,54,.06), 0 6px 16px rgba(15,36,54,.07)",
+        "purpose": "Appointment row hover only."
+      },
+      {
+        "name": "token-lift",
+        "value": "0 8px 24px rgba(15,36,54,.18)",
+        "purpose": "The sticky token summary only."
+      },
+      {
+        "name": "segment-knob",
+        "value": "0 1px 2px rgba(15,36,54,.12), 0 1px 4px rgba(15,36,54,.06)",
+        "purpose": "Selected half of the visit-type segmented control."
+      },
+      {
+        "name": "focus-ring-field",
+        "value": "0 0 0 3px rgba(21,89,168,.18)",
+        "purpose": "Field focus, with a clinical-blue border."
+      }
+    ],
+    "motion": [
+      {
+        "name": "tb-ease",
+        "value": "cubic-bezier(.16,1,.3,1)",
+        "purpose": "The one easing for all authored motion (--tb-ease)."
+      },
+      {
+        "name": "state-change",
+        "value": "150ms ease-out",
+        "purpose": "Background, border and colour transitions on buttons, links, fields, tiles and rows."
+      },
+      {
+        "name": "page-enter",
+        "value": "280ms cubic-bezier(.16,1,.3,1)",
+        "purpose": "Pages and the login screen settle in with a 6px rise from transparent."
+      },
+      {
+        "name": "press",
+        "value": "100ms ease-out",
+        "purpose": "Button :active nudge, translateY(1px) scale(.985)."
+      },
+      {
+        "name": "token-in",
+        "value": "220ms cubic-bezier(.16,1,.3,1)",
+        "purpose": "Summary numeral re-entry on slot change: 6px rise from 30% opacity with 2px blur."
+      },
+      {
+        "name": "slot-fill",
+        "value": "260ms cubic-bezier(.16,1,.3,1)",
+        "purpose": "Ink layer of the chosen slot tile grows from the bottom (scaleY 0 to 1)."
+      },
+      {
+        "name": "avatar-ring",
+        "value": "200ms cubic-bezier(.16,1,.3,1)",
+        "purpose": "Blue selection ring around the chosen doctor's avatar."
+      },
+      {
+        "name": "visit-thumb",
+        "value": "300ms cubic-bezier(.16,1,.3,1)",
+        "purpose": "One white knob slides between In-person and Video."
+      },
+      {
+        "name": "board-switch-on",
+        "value": "500ms cubic-bezier(.16,1,.3,1), 40ms steps",
+        "purpose": "Login board slots switch on once, left to right, dim ink to amber."
+      },
+      {
+        "name": "row-stagger",
+        "value": "340ms cubic-bezier(.16,1,.3,1), 35ms steps capped at 175ms",
+        "purpose": "Appointment rows arrive with an 8px rise; sixth row onward shares the cap."
+      },
+      {
+        "name": "cancel-strike",
+        "value": "360ms cubic-bezier(.16,1,.3,1) 80ms delay",
+        "purpose": "Strike draws across a cancelled token; chip and pill colours cross-fade over 300ms ease-out."
+      },
+      {
+        "name": "issue-glow",
+        "value": "900ms cubic-bezier(.16,1,.3,1)",
+        "purpose": "Focal: summary numeral glows amber and swells to 1.04 and back when the token is issued."
+      },
+      {
+        "name": "issue-reveal",
+        "value": "550ms cubic-bezier(.16,1,.3,1) 120ms delay",
+        "purpose": "Focal: the issued note reveals left to right via clip-path."
+      },
+      {
+        "name": "issue-stamp",
+        "value": "400ms cubic-bezier(.16,1,.3,1) 350ms delay",
+        "purpose": "Focal: the Token issued stamp lands from scale 1.25 and -4deg."
+      },
+      {
+        "name": "shimmer",
+        "value": "1.2s ease-in-out infinite",
+        "purpose": "Skeleton rows while doctors or appointments load."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: reduce",
+        "purpose": "Entrances, stagger, shimmer, token-in and press removed; fill, thumb and strike jump to end state; token-issued sequence becomes a 200ms opacity fade."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet",
+        "value": "900px"
+      },
+      {
+        "name": "mobile",
+        "value": "640px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The page action and form submits on white surfaces.",
+      "html": "<button class=\"ds-btn ds-btn-primary\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\"><path d=\"M12 5v14M5 12h14\"/></svg>Book appointment</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:40px;padding:0 16px;border-radius:7px;border:1px solid transparent;font:600 14px/1 -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;cursor:pointer;transition:background-color .15s ease-out,border-color .15s ease-out,color .15s ease-out;} .ds-btn:focus-visible{outline:2px solid #1559A8;outline-offset:2px;} .ds-btn:disabled{opacity:.55;cursor:not-allowed;} .ds-btn-primary{background:#1559A8;color:#fff;} .ds-btn-primary:hover:not(:disabled){background:#0F4A8F;}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Neutral action, e.g. Clear filters.",
+      "html": "<button class=\"ds-btn ds-btn-secondary\">Clear filters</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:40px;padding:0 16px;border-radius:7px;border:1px solid transparent;font:600 14px/1 -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;cursor:pointer;transition:background-color .15s ease-out,border-color .15s ease-out,color .15s ease-out;} .ds-btn:focus-visible{outline:2px solid #1559A8;outline-offset:2px;} .ds-btn:disabled{opacity:.55;cursor:not-allowed;} .ds-btn-secondary{background:#fff;color:#13212F;border-color:#B9C7D4;} .ds-btn-secondary:hover:not(:disabled){background:#F4F7FA;}"
+    },
+    {
+      "name": "Cancel Button",
+      "kind": "button",
+      "refersTo": "button-danger",
+      "description": "Compact destructive action, shown only on booked appointments.",
+      "html": "<button class=\"ds-btn ds-btn-danger\">Cancel</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:40px;padding:0 16px;border-radius:7px;border:1px solid transparent;font:600 14px/1 -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;cursor:pointer;transition:background-color .15s ease-out,border-color .15s ease-out,color .15s ease-out;} .ds-btn:focus-visible{outline:2px solid #1559A8;outline-offset:2px;} .ds-btn:disabled{opacity:.55;cursor:not-allowed;} .ds-btn-danger{background:#fff;color:#B42318;border-color:#F3C3BE;height:34px;padding:0 12px;font-size:13px;} .ds-btn-danger:hover:not(:disabled){background:#FDEDEB;}"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Label above a 42px field; blue border and ring on focus.",
+      "html": "<label class=\"ds-field\">Email<input type=\"email\" placeholder=\"you@example.com\"></label>",
+      "css": ".ds-field{display:flex;flex-direction:column;gap:6px;width:300px;font:600 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;color:#2C3D4F;} .ds-field input{height:42px;padding:0 12px;border:1px solid #B9C7D4;border-radius:7px;font:400 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;color:#13212F;background:#fff;transition:border-color .15s,box-shadow .15s;} .ds-field input::placeholder{color:#66768A;} .ds-field input:hover{border-color:#93A5B7;} .ds-field input:focus{outline:none;border-color:#1559A8;box-shadow:0 0 0 3px rgba(21,89,168,.18);}"
+    },
+    {
+      "name": "Top Bar Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link-active",
+      "description": "Ink shell with the mark; the current route gets a 2px underline (amber in the build, a legacy accent not to extend). On phones Logout sits in the brand row.",
+      "html": "<nav class=\"ds-topbar\"><span class=\"ds-brand\"><svg width=\"30\" height=\"30\" viewBox=\"0 0 32 32\"><rect x=\"1\" y=\"1\" width=\"30\" height=\"30\" rx=\"7\" fill=\"#F4B23E\"/><path d=\"M16 8.5v15M8.5 16h15\" stroke=\"#0F2436\" stroke-width=\"3.2\" stroke-linecap=\"round\"/></svg>MediSlot</span><a class=\"ds-nav-link\" href=\"#\">Book Appointment</a><a class=\"ds-nav-link\" aria-current=\"page\" href=\"#\">My Appointments</a></nav>",
+      "css": ".ds-topbar{display:flex;align-items:center;gap:4px;height:64px;padding:0 28px;background:#0F2436;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;} .ds-brand{display:flex;align-items:center;gap:10px;color:#fff;font-weight:700;font-size:18px;letter-spacing:-.01em;margin-right:auto;} .ds-nav-link{color:#C6D3E0;text-decoration:none;font-size:14px;font-weight:500;padding:8px 12px;border-radius:7px;transition:background-color .15s ease-out,color .15s ease-out;} .ds-nav-link:hover{color:#fff;background:#1A3550;} .ds-nav-link:focus-visible{outline:2px solid #fff;outline-offset:2px;} .ds-nav-link[aria-current=page]{color:#fff;background:#1A3550;text-decoration:underline 2px #F4B23E;text-underline-offset:7px;}"
+    },
+    {
+      "name": "Slot Picker",
+      "kind": "custom",
+      "refersTo": "slot-tile",
+      "description": "Signature: radio tiles; ink fills the chosen tile from the bottom and its numeral turns amber; a 409 slot is struck and dashed.",
+      "html": "<div class=\"ds-slots\"><label class=\"ds-slot\"><input type=\"radio\" name=\"s\"><span class=\"t\">09:00</span><span class=\"st\">Open</span></label><label class=\"ds-slot\"><input type=\"radio\" name=\"s\" checked><span class=\"t\">09:30</span><span class=\"st\">Selected</span></label><label class=\"ds-slot is-taken\"><input type=\"radio\" name=\"s\"><span class=\"t\">10:00</span><span class=\"st\">Taken</span></label><label class=\"ds-slot\"><input type=\"radio\" name=\"s\"><span class=\"t\">10:30</span><span class=\"st\">Open</span></label></div>",
+      "css": ".ds-slots{display:grid;grid-template-columns:repeat(4,96px);gap:10px;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;} .ds-slot{position:relative;overflow:hidden;isolation:isolate;display:flex;flex-direction:column;align-items:center;gap:2px;padding:12px 0 10px;border-radius:7px;background:#fff;border:1px solid #B9C7D4;cursor:pointer;transition:background-color .15s ease-out,border-color .15s ease-out;} .ds-slot input{position:absolute;opacity:0;width:1px;height:1px;margin:0;pointer-events:none;} .ds-slot:hover{border-color:#0F2436;} .ds-slot:has(input:focus-visible){outline:2px solid #1559A8;outline-offset:2px;} .ds-slot .t{font-size:20px;font-weight:700;font-variant-numeric:tabular-nums;color:#13212F;} .ds-slot .st{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:#556577;} .ds-slot::before{content:\"\";position:absolute;inset:0;background:#0F2436;transform:scaleY(0);transform-origin:bottom;transition:transform .26s cubic-bezier(.16,1,.3,1);z-index:-1;} .ds-slot:has(input:checked){border-color:#0F2436;} .ds-slot:has(input:checked)::before{transform:scaleY(1);} @media (prefers-reduced-motion:reduce){.ds-slot::before{transition:none;}} .ds-slot:has(input:checked) .t{color:#F4B23E;} .ds-slot:has(input:checked) .st{color:#C6D3E0;} .ds-slot.is-taken{background:#F2F4F6;border-style:dashed;} .ds-slot.is-taken .t{color:#6F7D8C;text-decoration:line-through;} .ds-slot.is-taken .st{color:#B42318;}"
+    },
+    {
+      "name": "Token Summary",
+      "kind": "card",
+      "refersTo": "token-summary",
+      "description": "Signature: sticky ink panel (aria-label \"Your token\", no visible label) with the chosen slot as a 64px amber numeral, facts, fee and the blue Book button; a sticky bottom bar at 900px and below.",
+      "html": "<aside class=\"ds-summary\" aria-label=\"Your token\"><p class=\"tm\">09:30</p><dl><div><dt>Doctor</dt><dd>Dr. Asha Mehta</dd></div><div><dt>Visit</dt><dd>In-person at clinic</dd></div></dl><p class=\"fee\">Payable fee: ₹500</p><button class=\"ds-book\">Book appointment</button><div class=\"iss\"><span class=\"stamp\">Token issued</span><a href=\"#\">View my appointments</a></div></aside>",
+      "css": ".ds-summary{width:300px;background:#0F2436;color:#fff;border-radius:10px;padding:24px;box-shadow:0 8px 24px rgba(15,36,54,.18);font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;} .ds-summary .tm{margin:4px 0 16px;font-size:64px;line-height:1;font-weight:750;letter-spacing:-.02em;color:#F4B23E;font-variant-numeric:tabular-nums;} .ds-summary dl{margin:0 0 16px;padding:16px 0 0;border-top:1px solid #2A4866;display:flex;flex-direction:column;gap:10px;} .ds-summary dl div{display:flex;justify-content:space-between;gap:12px;font-size:14px;} .ds-summary dt{color:#C6D3E0;} .ds-summary dd{margin:0;font-weight:600;} .ds-summary .fee{margin:0;padding:14px 0;border-top:1px solid #2A4866;border-bottom:1px solid #2A4866;font-size:18px;font-weight:700;font-variant-numeric:tabular-nums;} .ds-summary .fee{margin:0 0 16px;} .ds-book{width:100%;height:40px;border:0;border-radius:7px;background:#1559A8;color:#fff;font:600 14px/1 inherit;cursor:pointer;transition:background-color .15s ease-out,transform .1s ease-out;} .ds-book:hover{background:#0F4A8F;} .ds-book:active{transform:translateY(1px) scale(.985);} .ds-book:focus-visible{outline:2px solid #1559A8;outline-offset:2px;} .ds-summary .iss{margin-top:16px;padding:14px;border-radius:7px;background:#1A3550;border:1px solid #2A4866;display:flex;flex-direction:column;gap:6px;font-size:14px;} .ds-summary .stamp{align-self:flex-start;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#0F2436;background:#fff;padding:3px 8px;border-radius:4px;} .ds-summary .iss a{color:#fff;text-decoration:underline;text-underline-offset:3px;}"
+    },
+    {
+      "name": "Appointment Row",
+      "kind": "card",
+      "refersTo": "token-chip",
+      "description": "Signature: ink token chip, doctor and meta, facts, status pill and Cancel only when booked.",
+      "html": "<article class=\"ds-appt\"><div class=\"ds-token\"><span class=\"tt\">10:30</span><span class=\"td\">12/12/2026</span></div><div><h3>Dr. Rohan Shah</h3><p class=\"meta\">Cardiologist · <span class=\"mono\">APT-0042</span></p></div><span class=\"ds-tag\">VIDEO</span><span class=\"ds-pill\">booked</span><button class=\"ds-cancel\">Cancel</button></article>",
+      "css": ".ds-appt{display:grid;grid-template-columns:112px minmax(0,1fr) auto auto auto;align-items:center;gap:20px;width:680px;background:#fff;border:1px solid #D6DFE8;border-radius:10px;padding:10px 20px 10px 10px;box-shadow:0 1px 2px rgba(15,36,54,.06),0 2px 8px rgba(15,36,54,.04);font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;color:#13212F;transition:border-color .15s,box-shadow .15s;} .ds-appt:hover{border-color:#B9C7D4;box-shadow:0 2px 4px rgba(15,36,54,.06),0 6px 16px rgba(15,36,54,.07);} .ds-token{background:#0F2436;border-radius:7px;padding:12px 8px;display:flex;flex-direction:column;align-items:center;gap:2px;} .ds-token .tt{color:#F4B23E;font-size:24px;font-weight:750;line-height:1.1;font-variant-numeric:tabular-nums;} .ds-token .td{color:#C6D3E0;font-size:12px;font-variant-numeric:tabular-nums;} .ds-appt h3{margin:0;font-size:16px;font-weight:650;} .ds-appt .meta{margin:2px 0 0;color:#556577;font-size:13px;} .ds-appt .mono{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.86em;} .ds-tag{font-size:11px;font-weight:700;letter-spacing:.05em;color:#1559A8;background:#E6EEF8;border:1px solid #C5D7EE;border-radius:4px;padding:1px 6px;} .ds-pill{color:#fff;background:#1D5FD1;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;text-transform:capitalize;} .ds-cancel{height:34px;padding:0 12px;border-radius:7px;background:#fff;color:#B42318;border:1px solid #F3C3BE;font:600 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;cursor:pointer;} .ds-cancel:hover{background:#FDEDEB;} .ds-cancel:focus-visible{outline:2px solid #1559A8;outline-offset:2px;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Token Board",
+    "overview": "**Creative North Star: \"The Token Board\"**\n\nA booking is a clinic token you hold, and the slot time is the number printed on it. The system is built like a waiting-room token board: an ink-navy shell carries the brand, the navigation and every token, while the work happens on white sheets laid over a cool blue-grey ground. Numbers are the heroes. Slot times are set large, bold and tabular in amber on ink, so the one fact a patient cares about reads from across the room.\n\nDensity is that of a working clinic system, not a marketing page. Forms are stacked white fieldsets, lists are compact rows, and colour is spent on state: blue for the action and the selection, amber for the token, red and green only for clash and confirmation. It rejects the category default of rounded white doctor cards with stock photos and a soft-blue gradient hero; there are no doctor photos, and none are invented. Identity comes from initials on ink discs and from the token chips.",
+    "keyCharacteristics": [
+      "Ink-navy shell (top bar, login board, token summary, token chips) over a blue-grey ground with white hairline-bordered surfaces.",
+      "Slot times as amber tabular numerals on ink: the slot picker's selected tile, the sticky summary token, and each appointment row's leading chip.",
+      "Tabular numerals wherever data appears: times, dates, fees, counts.",
+      "One authored stroke icon set (24px grid, 1.75 stroke, round caps), always inheriting `currentColor`.",
+      "Native radios and selects restyled through `:has()`, never replaced with div widgets.",
+      "One easing (`cubic-bezier(.16,1,.3,1)`) for all authored motion: quiet feedback everywhere, one focal moment when a token is issued."
+    ],
+    "rules": [
+      {
+        "name": "The Amber Is the Number Rule",
+        "body": "Token amber is for numerals on an ink ground and nothing else: no amber buttons, rings, stamps or links, and never amber on white or on the blue-grey ground. On ink, everything that is not the number speaks in white or ink-text (the \"Token issued\" stamp is ink on white; its link is white and underlined). Three older amber accents on ink remain in the build (avatar initials, the active-route underline, the mark tile); they are not a pattern to extend.",
+        "section": "colors"
+      },
+      {
+        "name": "The Blue Means Act Rule",
+        "body": "Clinical blue marks what the patient can do or has chosen on light surfaces: the primary action, the selected option, focus. It is not used for decoration, headings or large fills.",
+        "section": "colors"
+      },
+      {
+        "name": "The Status Is Never Colour Alone Rule",
+        "body": "Every status colour carries its word (the pill reads \"booked\", \"cancelled\"); taken slots are also struck through, dashed and labelled \"Taken\".",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Figures Rule",
+        "body": "Every time, date, fee and count is set with `font-variant-numeric: tabular-nums` so columns of tokens align and digits never jitter as values change.",
+        "section": "typography"
+      },
+      {
+        "name": "The Weight Not Size Rule",
+        "body": "Below the headline, hierarchy is carried by weight (600, 650, 700, 750) and colour (text vs muted), with sizes held between 12px and 18px.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Floating Token Rule",
+        "body": "At rest, only the token summary is lifted off the page. Everything else is a sheet with a hairline; Row Lift appears only on hover.",
+        "section": "elevation"
+      },
+      {
+        "name": "The One Focal Moment Rule",
+        "body": "Only the issued token gets a staged, multi-part sequence. Everything else is a single short transform or fade under 350ms per element.",
+        "section": "components"
+      },
+      {
+        "name": "The Reduced Motion Rule",
+        "body": "Under `prefers-reduced-motion: reduce`, entrances, the board switch-on, the row stagger, the shimmer, the token re-entry and the press nudge are removed; the slot fill, visit thumb and cancel strike jump to their end state; the token-issued sequence collapses to a 200ms opacity fade. State is never carried by motion alone.",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "**Do** set every slot time and appointment token as an amber tabular numeral on an ink chip or panel.",
+      "**Do** keep amber for numerals on ink, and spend clinical blue on actions, selections and focus, including the Book button and selection rings on ink-adjacent elements.",
+      "**Do** animate with `cubic-bezier(.16,1,.3,1)` and transforms or opacity, keep each element under 350ms outside the token-issued sequence, and give every animation a reduced-motion fallback.",
+      "**Do** use `font-variant-numeric: tabular-nums` on every time, date, fee and count.",
+      "**Do** build choices from native radios and selects, styled with `:has(input:checked)` and `:has(input:focus-visible)`, with the input visually hidden but focusable.",
+      "**Do** draw icons from the authored stroke set (24px grid, 1.75 stroke, round caps, `currentColor`).",
+      "**Do** pair every status colour with its word, and mark taken slots with strike, dashed border and the word \"Taken\".",
+      "**Do** represent doctors by initials on ink discs.",
+      "**Do** keep the token and its Book action on screen at every width: side panel on desktop, sticky bottom bar at 900px and below."
+    ],
+    "donts": [
+      "**Don't** build doctor choices as photo cards or open a page with a soft-blue gradient hero.",
+      "**Don't** invent doctor photos, testimonials, ratings or a clinic address.",
+      "**Don't** put amber text or fills on white or on the ground, and don't use amber for buttons, rings, stamps, links or any new non-numeral accent.",
+      "**Don't** stage a second focal sequence; issuing the token is the only one.",
+      "**Don't** lift any resting surface other than the token summary above the Sheet shadow; Row Lift is a hover response only.",
+      "**Don't** set numerals with proportional figures where they sit in a column or update live."
+    ]
+  }
+}
